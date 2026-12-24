@@ -1,0 +1,1547 @@
+{
+  "Version": 1,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Parent": 0,
+      "Name": "Ugc",
+      "ClassName": "DataModel",
+      "Path": "Ugc [DataModel]"
+    },
+    {
+      "Id": 2,
+      "Parent": 0,
+      "Name": "Nil",
+      "ClassName": "Folder",
+      "Path": "Nil [Folder]"
+    },
+    {
+      "Id": 3,
+      "Parent": 1,
+      "Name": "Players",
+      "ClassName": "Players",
+      "Path": "Ugc [DataModel]/Players [Players]"
+    },
+    {
+      "Id": 4,
+      "Parent": 3,
+      "Name": "hotshy",
+      "ClassName": "Player",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]"
+    },
+    {
+      "Id": 5,
+      "Parent": 4,
+      "Name": "PlayerScripts",
+      "ClassName": "PlayerScripts",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]"
+    },
+    {
+      "Id": 6,
+      "Parent": 5,
+      "Name": "source",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]"
+    },
+    {
+      "Id": 7,
+      "Parent": 6,
+      "Name": "ChatTags",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/ChatTags [LocalScript]"
+    },
+    {
+      "Id": 8,
+      "Parent": 6,
+      "Name": "client",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]"
+    },
+    {
+      "Id": 9,
+      "Parent": 8,
+      "Name": "GUI",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]"
+    },
+    {
+      "Id": 10,
+      "Parent": 9,
+      "Name": "GuiMenus",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]"
+    },
+    {
+      "Id": 11,
+      "Parent": 10,
+      "Name": "Mod",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]"
+    },
+    {
+      "Id": 12,
+      "Parent": 11,
+      "Name": "ModParents",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/ModParents [ModuleScript]"
+    },
+    {
+      "Id": 13,
+      "Parent": 5,
+      "Name": "PlayerModule",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]"
+    },
+    {
+      "Id": 14,
+      "Parent": 13,
+      "Name": "ControlModule",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]"
+    },
+    {
+      "Id": 15,
+      "Parent": 14,
+      "Name": "BaseCharacterController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/BaseCharacterController [ModuleScript]"
+    },
+    {
+      "Id": 16,
+      "Parent": 4,
+      "Name": "PlayerGui",
+      "ClassName": "PlayerGui",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]"
+    },
+    {
+      "Id": 17,
+      "Parent": 16,
+      "Name": "MainGui",
+      "ClassName": "ScreenGui",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]"
+    },
+    {
+      "Id": 18,
+      "Parent": 17,
+      "Name": "Menus",
+      "ClassName": "ScreenGui",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]"
+    },
+    {
+      "Id": 19,
+      "Parent": 18,
+      "Name": "Settings",
+      "ClassName": "ImageLabel",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]"
+    },
+    {
+      "Id": 20,
+      "Parent": 19,
+      "Name": "Menus",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]"
+    },
+    {
+      "Id": 21,
+      "Parent": 20,
+      "Name": "Settings",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]"
+    },
+    {
+      "Id": 22,
+      "Parent": 21,
+      "Name": "Frame",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]"
+    },
+    {
+      "Id": 23,
+      "Parent": 22,
+      "Name": "ServerJob",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerJob [Frame]"
+    },
+    {
+      "Id": 24,
+      "Parent": 23,
+      "Name": "LocalScript",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerJob [Frame]/LocalScript [LocalScript]"
+    },
+    {
+      "Id": 25,
+      "Parent": 8,
+      "Name": "InputControl",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputControl [ModuleScript]"
+    },
+    {
+      "Id": 26,
+      "Parent": 13,
+      "Name": "CommonUtils",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CommonUtils [Folder]"
+    },
+    {
+      "Id": 27,
+      "Parent": 26,
+      "Name": "CharacterUtil",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CommonUtils [Folder]/CharacterUtil [ModuleScript]"
+    },
+    {
+      "Id": 28,
+      "Parent": 8,
+      "Name": "RemoteEvents",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/RemoteEvents [ModuleScript]"
+    },
+    {
+      "Id": 29,
+      "Parent": 10,
+      "Name": "Extras",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Extras [Folder]"
+    },
+    {
+      "Id": 30,
+      "Parent": 29,
+      "Name": "TutorialNav",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Extras [Folder]/TutorialNav [LocalScript]"
+    },
+    {
+      "Id": 31,
+      "Parent": 10,
+      "Name": "Settings",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]"
+    },
+    {
+      "Id": 32,
+      "Parent": 31,
+      "Name": "SettingsMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]"
+    },
+    {
+      "Id": 33,
+      "Parent": 32,
+      "Name": "SettingFunctions",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]"
+    },
+    {
+      "Id": 34,
+      "Parent": 33,
+      "Name": "ReverbEnabled",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/ReverbEnabled [ModuleScript]"
+    },
+    {
+      "Id": 35,
+      "Parent": 14,
+      "Name": "DynamicThumbstick",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/DynamicThumbstick [ModuleScript]"
+    },
+    {
+      "Id": 36,
+      "Parent": 1,
+      "Name": "ReplicatedStorage",
+      "ClassName": "ReplicatedStorage",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]"
+    },
+    {
+      "Id": 37,
+      "Parent": 36,
+      "Name": "Modules",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]"
+    },
+    {
+      "Id": 38,
+      "Parent": 37,
+      "Name": "Item",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Item [ModuleScript]"
+    },
+    {
+      "Id": 39,
+      "Parent": 16,
+      "Name": "PopupGuis",
+      "ClassName": "ScreenGui",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]"
+    },
+    {
+      "Id": 40,
+      "Parent": 39,
+      "Name": "PlayerSelectGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/PlayerSelectGui [ModuleScript]"
+    },
+    {
+      "Id": 41,
+      "Parent": 13,
+      "Name": "CameraModule",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]"
+    },
+    {
+      "Id": 42,
+      "Parent": 41,
+      "Name": "VehicleCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VehicleCamera [ModuleScript]"
+    },
+    {
+      "Id": 43,
+      "Parent": 42,
+      "Name": "VehicleCameraCore",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VehicleCamera [ModuleScript]/VehicleCameraCore [ModuleScript]"
+    },
+    {
+      "Id": 44,
+      "Parent": 32,
+      "Name": "SettingTooltips",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingTooltips [ModuleScript]"
+    },
+    {
+      "Id": 45,
+      "Parent": 14,
+      "Name": "TouchThumbstick",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/TouchThumbstick [ModuleScript]"
+    },
+    {
+      "Id": 46,
+      "Parent": 8,
+      "Name": "Cursor",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Cursor [ModuleScript]"
+    },
+    {
+      "Id": 47,
+      "Parent": 8,
+      "Name": "InputTypeChanged",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputTypeChanged [ModuleScript]"
+    },
+    {
+      "Id": 48,
+      "Parent": 14,
+      "Name": "AvatarAbilitiesInterface",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/AvatarAbilitiesInterface [ModuleScript]"
+    },
+    {
+      "Id": 49,
+      "Parent": 8,
+      "Name": "InputFunctions",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputFunctions [ModuleScript]"
+    },
+    {
+      "Id": 50,
+      "Parent": 49,
+      "Name": "ShoveEffects",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputFunctions [ModuleScript]/ShoveEffects [ModuleScript]"
+    },
+    {
+      "Id": 51,
+      "Parent": 6,
+      "Name": "HeightMusicHandler",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/HeightMusicHandler [LocalScript]"
+    },
+    {
+      "Id": 52,
+      "Parent": 26,
+      "Name": "CameraWrapper",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CommonUtils [Folder]/CameraWrapper [ModuleScript]"
+    },
+    {
+      "Id": 53,
+      "Parent": 18,
+      "Name": "Mod",
+      "ClassName": "ImageLabel",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]"
+    },
+    {
+      "Id": 54,
+      "Parent": 53,
+      "Name": "Menus",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]"
+    },
+    {
+      "Id": 55,
+      "Parent": 54,
+      "Name": "Employee",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Employee [Frame]"
+    },
+    {
+      "Id": 56,
+      "Parent": 55,
+      "Name": "EmployeeMenu",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Employee [Frame]/EmployeeMenu [LocalScript]"
+    },
+    {
+      "Id": 57,
+      "Parent": 22,
+      "Name": "ServerRegion",
+      "ClassName": "TextLabel",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerRegion [TextLabel]"
+    },
+    {
+      "Id": 58,
+      "Parent": 57,
+      "Name": "LocalScript",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerRegion [TextLabel]/LocalScript [LocalScript]"
+    },
+    {
+      "Id": 59,
+      "Parent": 6,
+      "Name": "CameraShake",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/CameraShake [LocalScript]"
+    },
+    {
+      "Id": 60,
+      "Parent": 41,
+      "Name": "VRCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VRCamera [ModuleScript]"
+    },
+    {
+      "Id": 61,
+      "Parent": 31,
+      "Name": "GuiNavigation",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/GuiNavigation [ModuleScript]"
+    },
+    {
+      "Id": 62,
+      "Parent": 54,
+      "Name": "Game",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Game [Frame]"
+    },
+    {
+      "Id": 63,
+      "Parent": 62,
+      "Name": "GameMenu_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Game [Frame]/GameMenu_Script [LocalScript]"
+    },
+    {
+      "Id": 64,
+      "Parent": 41,
+      "Name": "MouseLockController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/MouseLockController [ModuleScript]"
+    },
+    {
+      "Id": 65,
+      "Parent": 8,
+      "Name": "PickupSystem",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/PickupSystem [ModuleScript]"
+    },
+    {
+      "Id": 66,
+      "Parent": 65,
+      "Name": "System",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/PickupSystem [ModuleScript]/System [ModuleScript]"
+    },
+    {
+      "Id": 67,
+      "Parent": 39,
+      "Name": "WaypointIconGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/WaypointIconGui [ModuleScript]"
+    },
+    {
+      "Id": 68,
+      "Parent": 11,
+      "Name": "ToolgunMenus",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/ToolgunMenus [ModuleScript]"
+    },
+    {
+      "Id": 69,
+      "Parent": 39,
+      "Name": "ConfirmationGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/ConfirmationGui [ModuleScript]"
+    },
+    {
+      "Id": 70,
+      "Parent": 37,
+      "Name": "Radial",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Radial [ModuleScript]"
+    },
+    {
+      "Id": 71,
+      "Parent": 65,
+      "Name": "HumanoidCrosshair",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/PickupSystem [ModuleScript]/HumanoidCrosshair [ModuleScript]"
+    },
+    {
+      "Id": 72,
+      "Parent": 14,
+      "Name": "ClickToMoveController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/ClickToMoveController [ModuleScript]"
+    },
+    {
+      "Id": 73,
+      "Parent": 14,
+      "Name": "ClickToMoveDisplay",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/ClickToMoveDisplay [ModuleScript]"
+    },
+    {
+      "Id": 74,
+      "Parent": 26,
+      "Name": "ConnectionUtil",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CommonUtils [Folder]/ConnectionUtil [ModuleScript]"
+    },
+    {
+      "Id": 75,
+      "Parent": 39,
+      "Name": "AssetGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/AssetGui [ModuleScript]"
+    },
+    {
+      "Id": 76,
+      "Parent": 39,
+      "Name": "SliderGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/SliderGui [ModuleScript]"
+    },
+    {
+      "Id": 77,
+      "Parent": 54,
+      "Name": "Teleport",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Teleport [Frame]"
+    },
+    {
+      "Id": 78,
+      "Parent": 77,
+      "Name": "TeleportMenu_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Teleport [Frame]/TeleportMenu_Script [LocalScript]"
+    },
+    {
+      "Id": 79,
+      "Parent": 9,
+      "Name": "ServerVersionText",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/ServerVersionText [ModuleScript]"
+    },
+    {
+      "Id": 80,
+      "Parent": 8,
+      "Name": "ServiceModule",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/ServiceModule [ModuleScript]"
+    },
+    {
+      "Id": 81,
+      "Parent": 29,
+      "Name": "GamemodeMenu",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Extras [Folder]/GamemodeMenu [LocalScript]"
+    },
+    {
+      "Id": 82,
+      "Parent": 9,
+      "Name": "LoadingScreen",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/LoadingScreen [LocalScript]"
+    },
+    {
+      "Id": 83,
+      "Parent": 31,
+      "Name": "DonationMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/DonationMenu [ModuleScript]"
+    },
+    {
+      "Id": 84,
+      "Parent": 33,
+      "Name": "EatingSounds",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/EatingSounds [ModuleScript]"
+    },
+    {
+      "Id": 85,
+      "Parent": 1,
+      "Name": "Workspace",
+      "ClassName": "Workspace",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]"
+    },
+    {
+      "Id": 86,
+      "Parent": 85,
+      "Name": "GameObjects",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]"
+    },
+    {
+      "Id": 87,
+      "Parent": 86,
+      "Name": "Physical",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]/Physical [Folder]"
+    },
+    {
+      "Id": 88,
+      "Parent": 87,
+      "Name": "Players",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]/Physical [Folder]/Players [Folder]"
+    },
+    {
+      "Id": 89,
+      "Parent": 88,
+      "Name": "hotshy",
+      "ClassName": "Model",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]/Physical [Folder]/Players [Folder]/hotshy [Model]"
+    },
+    {
+      "Id": 90,
+      "Parent": 89,
+      "Name": "Animate",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]/Physical [Folder]/Players [Folder]/hotshy [Model]/Animate [LocalScript]"
+    },
+    {
+      "Id": 91,
+      "Parent": 11,
+      "Name": "Modules",
+      "ClassName": "Folder",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]"
+    },
+    {
+      "Id": 92,
+      "Parent": 91,
+      "Name": "Weld",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Weld [ModuleScript]"
+    },
+    {
+      "Id": 93,
+      "Parent": 41,
+      "Name": "ZoomController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/ZoomController [ModuleScript]"
+    },
+    {
+      "Id": 94,
+      "Parent": 93,
+      "Name": "Popper",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/ZoomController [ModuleScript]/Popper [ModuleScript]"
+    },
+    {
+      "Id": 95,
+      "Parent": 54,
+      "Name": "MapGeneration",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/MapGeneration [Frame]"
+    },
+    {
+      "Id": 96,
+      "Parent": 95,
+      "Name": "MapGeneration_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/MapGeneration [Frame]/MapGeneration_Script [LocalScript]"
+    },
+    {
+      "Id": 97,
+      "Parent": 96,
+      "Name": "SignEditor",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/MapGeneration [Frame]/MapGeneration_Script [LocalScript]/SignEditor [ModuleScript]"
+    },
+    {
+      "Id": 98,
+      "Parent": 10,
+      "Name": "MenuInputs",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/MenuInputs [ModuleScript]"
+    },
+    {
+      "Id": 99,
+      "Parent": 8,
+      "Name": "Camera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Camera [ModuleScript]"
+    },
+    {
+      "Id": 100,
+      "Parent": 14,
+      "Name": "VehicleController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/VehicleController [ModuleScript]"
+    },
+    {
+      "Id": 101,
+      "Parent": 37,
+      "Name": "Rank",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Rank [ModuleScript]"
+    },
+    {
+      "Id": 102,
+      "Parent": 33,
+      "Name": "_UpdateRotationNumber",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/_UpdateRotationNumber [ModuleScript]"
+    },
+    {
+      "Id": 103,
+      "Parent": 16,
+      "Name": "Hurt",
+      "ClassName": "ScreenGui",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/Hurt [ScreenGui]"
+    },
+    {
+      "Id": 104,
+      "Parent": 103,
+      "Name": "Freezing_Overlay",
+      "ClassName": "ImageLabel",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/Hurt [ScreenGui]/Freezing_Overlay [ImageLabel]"
+    },
+    {
+      "Id": 105,
+      "Parent": 104,
+      "Name": "LocalScript",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/Hurt [ScreenGui]/Freezing_Overlay [ImageLabel]/LocalScript [LocalScript]"
+    },
+    {
+      "Id": 106,
+      "Parent": 8,
+      "Name": "PlayerInfoDetection",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/PlayerInfoDetection [ModuleScript]"
+    },
+    {
+      "Id": 107,
+      "Parent": 6,
+      "Name": "Init",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/Init [LocalScript]"
+    },
+    {
+      "Id": 108,
+      "Parent": 91,
+      "Name": "Teleport",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Teleport [ModuleScript]"
+    },
+    {
+      "Id": 109,
+      "Parent": 8,
+      "Name": "Communication",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Communication [ModuleScript]"
+    },
+    {
+      "Id": 110,
+      "Parent": 6,
+      "Name": "SnowfallFollower",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/SnowfallFollower [LocalScript]"
+    },
+    {
+      "Id": 111,
+      "Parent": 33,
+      "Name": "HideRank",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/HideRank [ModuleScript]"
+    },
+    {
+      "Id": 112,
+      "Parent": 41,
+      "Name": "TransparencyController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/TransparencyController [ModuleScript]"
+    },
+    {
+      "Id": 113,
+      "Parent": 39,
+      "Name": "PasswordGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/PasswordGui [ModuleScript]"
+    },
+    {
+      "Id": 114,
+      "Parent": 31,
+      "Name": "KeybindsMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/KeybindsMenu [ModuleScript]"
+    },
+    {
+      "Id": 115,
+      "Parent": 9,
+      "Name": "PlayerStats",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/PlayerStats [ModuleScript]"
+    },
+    {
+      "Id": 116,
+      "Parent": 115,
+      "Name": "GuiAnimations",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/PlayerStats [ModuleScript]/GuiAnimations [ModuleScript]"
+    },
+    {
+      "Id": 117,
+      "Parent": 9,
+      "Name": "StateGuiActions",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/StateGuiActions [LocalScript]"
+    },
+    {
+      "Id": 118,
+      "Parent": 8,
+      "Name": "ErrorWatcher",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/ErrorWatcher [ModuleScript]"
+    },
+    {
+      "Id": 119,
+      "Parent": 9,
+      "Name": "PictureMode",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/PictureMode [ModuleScript]"
+    },
+    {
+      "Id": 120,
+      "Parent": 41,
+      "Name": "VRCameraTeleportDetector",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VRCameraTeleportDetector [ModuleScript]"
+    },
+    {
+      "Id": 121,
+      "Parent": 54,
+      "Name": "Log",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Log [Frame]"
+    },
+    {
+      "Id": 122,
+      "Parent": 121,
+      "Name": "LogScripts",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Log [Frame]/LogScripts [LocalScript]"
+    },
+    {
+      "Id": 123,
+      "Parent": 33,
+      "Name": "SoundtrackVolume",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/SoundtrackVolume [ModuleScript]"
+    },
+    {
+      "Id": 124,
+      "Parent": 8,
+      "Name": "Inventory",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Inventory [ModuleScript]"
+    },
+    {
+      "Id": 125,
+      "Parent": 39,
+      "Name": "MaterialGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/MaterialGui [ModuleScript]"
+    },
+    {
+      "Id": 126,
+      "Parent": 54,
+      "Name": "Spawn",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Spawn [Frame]"
+    },
+    {
+      "Id": 127,
+      "Parent": 126,
+      "Name": "SpawnMenu_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Spawn [Frame]/SpawnMenu_Script [LocalScript]"
+    },
+    {
+      "Id": 128,
+      "Parent": 31,
+      "Name": "CreditsMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/CreditsMenu [ModuleScript]"
+    },
+    {
+      "Id": 129,
+      "Parent": 8,
+      "Name": "ToolSystem",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/ToolSystem [ModuleScript]"
+    },
+    {
+      "Id": 130,
+      "Parent": 38,
+      "Name": "Object",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Item [ModuleScript]/Object [ModuleScript]"
+    },
+    {
+      "Id": 131,
+      "Parent": 54,
+      "Name": "Broadcast",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Broadcast [Frame]"
+    },
+    {
+      "Id": 132,
+      "Parent": 131,
+      "Name": "Broadcast_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Broadcast [Frame]/Broadcast_Script [LocalScript]"
+    },
+    {
+      "Id": 133,
+      "Parent": 39,
+      "Name": "TextGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/TextGui [ModuleScript]"
+    },
+    {
+      "Id": 134,
+      "Parent": 8,
+      "Name": "DeathScreen",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/DeathScreen [ModuleScript]"
+    },
+    {
+      "Id": 135,
+      "Parent": 41,
+      "Name": "Poppercam",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/Poppercam [ModuleScript]"
+    },
+    {
+      "Id": 136,
+      "Parent": 41,
+      "Name": "CameraToggleStateController",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/CameraToggleStateController [ModuleScript]"
+    },
+    {
+      "Id": 137,
+      "Parent": 33,
+      "Name": "DisplayAltitude",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/DisplayAltitude [ModuleScript]"
+    },
+    {
+      "Id": 138,
+      "Parent": 33,
+      "Name": "SuperHighFov",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/SuperHighFov [ModuleScript]"
+    },
+    {
+      "Id": 139,
+      "Parent": 98,
+      "Name": "BaseGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/MenuInputs [ModuleScript]/BaseGui [ModuleScript]"
+    },
+    {
+      "Id": 140,
+      "Parent": 91,
+      "Name": "Destroy",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Destroy [ModuleScript]"
+    },
+    {
+      "Id": 141,
+      "Parent": 41,
+      "Name": "CameraUI",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/CameraUI [ModuleScript]"
+    },
+    {
+      "Id": 142,
+      "Parent": 9,
+      "Name": "ConsoleScale",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/ConsoleScale [ModuleScript]"
+    },
+    {
+      "Id": 143,
+      "Parent": 9,
+      "Name": "Keybinds",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/Keybinds [ModuleScript]"
+    },
+    {
+      "Id": 144,
+      "Parent": 54,
+      "Name": "Kick",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Kick [Frame]"
+    },
+    {
+      "Id": 145,
+      "Parent": 144,
+      "Name": "Kick_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Kick [Frame]/Kick_Script [LocalScript]"
+    },
+    {
+      "Id": 146,
+      "Parent": 11,
+      "Name": "ToolgunFunctions",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/ToolgunFunctions [ModuleScript]"
+    },
+    {
+      "Id": 147,
+      "Parent": 41,
+      "Name": "OrbitalCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/OrbitalCamera [ModuleScript]"
+    },
+    {
+      "Id": 148,
+      "Parent": 1,
+      "Name": "ReplicatedFirst",
+      "ClassName": "ReplicatedFirst",
+      "Path": "Ugc [DataModel]/ReplicatedFirst [ReplicatedFirst]"
+    },
+    {
+      "Id": 149,
+      "Parent": 148,
+      "Name": "GuiInitialize",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/ReplicatedFirst [ReplicatedFirst]/GuiInitialize [LocalScript]"
+    },
+    {
+      "Id": 150,
+      "Parent": 22,
+      "Name": "ServerSeed",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerSeed [Frame]"
+    },
+    {
+      "Id": 151,
+      "Parent": 150,
+      "Name": "LocalScript",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerSeed [Frame]/LocalScript [LocalScript]"
+    },
+    {
+      "Id": 152,
+      "Parent": 89,
+      "Name": "FallDamage",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Workspace [Workspace]/GameObjects [Folder]/Physical [Folder]/Players [Folder]/hotshy [Model]/FallDamage [LocalScript]"
+    },
+    {
+      "Id": 153,
+      "Parent": 91,
+      "Name": "Duplicate",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Duplicate [ModuleScript]"
+    },
+    {
+      "Id": 154,
+      "Parent": 9,
+      "Name": "GamepassClock",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GamepassClock [ModuleScript]"
+    },
+    {
+      "Id": 155,
+      "Parent": 39,
+      "Name": "ColorGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/ColorGui [ModuleScript]"
+    },
+    {
+      "Id": 156,
+      "Parent": 41,
+      "Name": "Invisicam",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/Invisicam [ModuleScript]"
+    },
+    {
+      "Id": 157,
+      "Parent": 54,
+      "Name": "Rank",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Rank [Frame]"
+    },
+    {
+      "Id": 158,
+      "Parent": 157,
+      "Name": "Rank_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Rank [Frame]/Rank_Script [LocalScript]"
+    },
+    {
+      "Id": 159,
+      "Parent": 8,
+      "Name": "InputActions",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputActions [ModuleScript]"
+    },
+    {
+      "Id": 160,
+      "Parent": 54,
+      "Name": "Code",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Code [Frame]"
+    },
+    {
+      "Id": 161,
+      "Parent": 160,
+      "Name": "Code_Menu",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Code [Frame]/Code_Menu [LocalScript]"
+    },
+    {
+      "Id": 162,
+      "Parent": 39,
+      "Name": "JobIdGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/JobIdGui [ModuleScript]"
+    },
+    {
+      "Id": 163,
+      "Parent": 91,
+      "Name": "Paint",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Paint [ModuleScript]"
+    },
+    {
+      "Id": 164,
+      "Parent": 37,
+      "Name": "Footstep",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Footstep [ModuleScript]"
+    },
+    {
+      "Id": 165,
+      "Parent": 54,
+      "Name": "PlayerSettings",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/PlayerSettings [Frame]"
+    },
+    {
+      "Id": 166,
+      "Parent": 165,
+      "Name": "PlayerSettings_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/PlayerSettings [Frame]/PlayerSettings_Script [LocalScript]"
+    },
+    {
+      "Id": 167,
+      "Parent": 65,
+      "Name": "Gui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/PickupSystem [ModuleScript]/Gui [ModuleScript]"
+    },
+    {
+      "Id": 168,
+      "Parent": 9,
+      "Name": "Objectives",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/Objectives [LocalScript]"
+    },
+    {
+      "Id": 169,
+      "Parent": 91,
+      "Name": "Size",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Size [ModuleScript]"
+    },
+    {
+      "Id": 170,
+      "Parent": 91,
+      "Name": "Anchor",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Anchor [ModuleScript]"
+    },
+    {
+      "Id": 171,
+      "Parent": 41,
+      "Name": "LegacyCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/LegacyCamera [ModuleScript]"
+    },
+    {
+      "Id": 172,
+      "Parent": 41,
+      "Name": "VRVehicleCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VRVehicleCamera [ModuleScript]"
+    },
+    {
+      "Id": 173,
+      "Parent": 14,
+      "Name": "Gamepad",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/Gamepad [ModuleScript]"
+    },
+    {
+      "Id": 174,
+      "Parent": 26,
+      "Name": "FlagUtil",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CommonUtils [Folder]/FlagUtil [ModuleScript]"
+    },
+    {
+      "Id": 175,
+      "Parent": 6,
+      "Name": "BindInputs",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/BindInputs [LocalScript]"
+    },
+    {
+      "Id": 176,
+      "Parent": 175,
+      "Name": "ResetCallback",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/BindInputs [LocalScript]/ResetCallback [ModuleScript]"
+    },
+    {
+      "Id": 177,
+      "Parent": 129,
+      "Name": "Medkit",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/ToolSystem [ModuleScript]/Medkit [ModuleScript]"
+    },
+    {
+      "Id": 178,
+      "Parent": 41,
+      "Name": "ClassicCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/ClassicCamera [ModuleScript]"
+    },
+    {
+      "Id": 179,
+      "Parent": 39,
+      "Name": "TvChannelGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/TvChannelGui [ModuleScript]"
+    },
+    {
+      "Id": 180,
+      "Parent": 39,
+      "Name": "MapPaintGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/MapPaintGui [ModuleScript]"
+    },
+    {
+      "Id": 181,
+      "Parent": 39,
+      "Name": "PlayerList",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/PlayerList [ModuleScript]"
+    },
+    {
+      "Id": 182,
+      "Parent": 33,
+      "Name": "FieldOfView",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/FieldOfView [ModuleScript]"
+    },
+    {
+      "Id": 183,
+      "Parent": 9,
+      "Name": "DayNightText",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/DayNightText [ModuleScript]"
+    },
+    {
+      "Id": 184,
+      "Parent": 14,
+      "Name": "Keyboard",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/Keyboard [ModuleScript]"
+    },
+    {
+      "Id": 185,
+      "Parent": 6,
+      "Name": "TaggedItemHandler",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/TaggedItemHandler [LocalScript]"
+    },
+    {
+      "Id": 186,
+      "Parent": 41,
+      "Name": "CameraInput",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/CameraInput [ModuleScript]"
+    },
+    {
+      "Id": 187,
+      "Parent": 41,
+      "Name": "CameraUtils",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/CameraUtils [ModuleScript]"
+    },
+    {
+      "Id": 188,
+      "Parent": 33,
+      "Name": "EnvironmentVolume",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/EnvironmentVolume [ModuleScript]"
+    },
+    {
+      "Id": 189,
+      "Parent": 33,
+      "Name": "MasterVolume",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/MasterVolume [ModuleScript]"
+    },
+    {
+      "Id": 190,
+      "Parent": 8,
+      "Name": "HurtEffects",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/HurtEffects [ModuleScript]"
+    },
+    {
+      "Id": 191,
+      "Parent": 29,
+      "Name": "WaypointsMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Extras [Folder]/WaypointsMenu [ModuleScript]"
+    },
+    {
+      "Id": 192,
+      "Parent": 54,
+      "Name": "Time",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Time [Frame]"
+    },
+    {
+      "Id": 193,
+      "Parent": 192,
+      "Name": "TimeMenu_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Time [Frame]/TimeMenu_Script [LocalScript]"
+    },
+    {
+      "Id": 194,
+      "Parent": 53,
+      "Name": "InterfaceManager",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/InterfaceManager [LocalScript]"
+    },
+    {
+      "Id": 195,
+      "Parent": 31,
+      "Name": "ReportMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/ReportMenu [ModuleScript]"
+    },
+    {
+      "Id": 196,
+      "Parent": 33,
+      "Name": "GlobalShadows",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Settings [Folder]/SettingsMenu [ModuleScript]/SettingFunctions [Folder]/GlobalShadows [ModuleScript]"
+    },
+    {
+      "Id": 197,
+      "Parent": 22,
+      "Name": "ServerAge",
+      "ClassName": "ImageLabel",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerAge [ImageLabel]"
+    },
+    {
+      "Id": 198,
+      "Parent": 197,
+      "Name": "ServerAge",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Settings [ImageLabel]/Menus [Frame]/Settings [Frame]/Frame [Frame]/ServerAge [ImageLabel]/ServerAge [LocalScript]"
+    },
+    {
+      "Id": 199,
+      "Parent": 14,
+      "Name": "TouchJump",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/ControlModule [ModuleScript]/TouchJump [ModuleScript]"
+    },
+    {
+      "Id": 200,
+      "Parent": 91,
+      "Name": "Balloon",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Balloon [ModuleScript]"
+    },
+    {
+      "Id": 201,
+      "Parent": 91,
+      "Name": "Explode",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Explode [ModuleScript]"
+    },
+    {
+      "Id": 202,
+      "Parent": 91,
+      "Name": "Rope",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Rope [ModuleScript]"
+    },
+    {
+      "Id": 203,
+      "Parent": 39,
+      "Name": "Master",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/Master [ModuleScript]"
+    },
+    {
+      "Id": 204,
+      "Parent": 96,
+      "Name": "MapSettings",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/MapGeneration [Frame]/MapGeneration_Script [LocalScript]/MapSettings [ModuleScript]"
+    },
+    {
+      "Id": 205,
+      "Parent": 91,
+      "Name": "Force",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Mod [Folder]/Modules [Folder]/Force [ModuleScript]"
+    },
+    {
+      "Id": 206,
+      "Parent": 25,
+      "Name": "EmoteMenu",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputControl [ModuleScript]/EmoteMenu [ModuleScript]"
+    },
+    {
+      "Id": 207,
+      "Parent": 39,
+      "Name": "RockGui",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/PopupGuis [ScreenGui]/RockGui [ModuleScript]"
+    },
+    {
+      "Id": 208,
+      "Parent": 29,
+      "Name": "GuiNavigation",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/GuiMenus [Folder]/Extras [Folder]/GuiNavigation [ModuleScript]"
+    },
+    {
+      "Id": 209,
+      "Parent": 9,
+      "Name": "CalendarHover",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/GUI [Folder]/CalendarHover [LocalScript]"
+    },
+    {
+      "Id": 210,
+      "Parent": 41,
+      "Name": "VRBaseCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/VRBaseCamera [ModuleScript]"
+    },
+    {
+      "Id": 211,
+      "Parent": 54,
+      "Name": "Music",
+      "ClassName": "Frame",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Music [Frame]"
+    },
+    {
+      "Id": 212,
+      "Parent": 211,
+      "Name": "Music_Script",
+      "ClassName": "LocalScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerGui [PlayerGui]/MainGui [ScreenGui]/Menus [ScreenGui]/Mod [ImageLabel]/Menus [Frame]/Music [Frame]/Music_Script [LocalScript]"
+    },
+    {
+      "Id": 213,
+      "Parent": 8,
+      "Name": "MobileService",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/MobileService [ModuleScript]"
+    },
+    {
+      "Id": 214,
+      "Parent": 37,
+      "Name": "Date",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Date [ModuleScript]"
+    },
+    {
+      "Id": 215,
+      "Parent": 41,
+      "Name": "BaseOcclusion",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/BaseOcclusion [ModuleScript]"
+    },
+    {
+      "Id": 216,
+      "Parent": 8,
+      "Name": "Playerlist",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Playerlist [ModuleScript]"
+    },
+    {
+      "Id": 217,
+      "Parent": 8,
+      "Name": "Building",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/Building [ModuleScript]"
+    },
+    {
+      "Id": 218,
+      "Parent": 37,
+      "Name": "Tween",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/ReplicatedStorage [ReplicatedStorage]/Modules [Folder]/Tween [ModuleScript]"
+    },
+    {
+      "Id": 219,
+      "Parent": 41,
+      "Name": "BaseCamera",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/PlayerModule [ModuleScript]/CameraModule [ModuleScript]/BaseCamera [ModuleScript]"
+    },
+    {
+      "Id": 220,
+      "Parent": 49,
+      "Name": "WhistlingHighlighting",
+      "ClassName": "ModuleScript",
+      "Path": "Ugc [DataModel]/Players [Players]/hotshy [Player]/PlayerScripts [PlayerScripts]/source [Folder]/client [Folder]/InputFunctions [ModuleScript]/WhistlingHighlighting [ModuleScript]"
+    }
+  ],
+  "PlaceId": 2768379856,
+  "PlaceVersion": 545
+}
