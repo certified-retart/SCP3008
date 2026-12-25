@@ -1,6 +1,6 @@
-local Manager = {}
+local GameInterface = {}
 
-function Manager.new()
+function GameInterface.new()
     local self = setmetatable({
         Permissions = {
             Pickup = true,
@@ -9,13 +9,23 @@ function Manager.new()
 
         Revert = {}
     }, {
-        __index = Manager
+        __index = GameInterface
     })
 
     return self
 end
 
-function Manager:Pickup(Object)
+function GameInterface:Pickup(Object, Overwrite)
+    if self.Game.Building:GetHoldingModel() and not Overwrite then
+        return false, "Already holding an item."
+    end
+
+    self:Drop()
+
+    if self.Game.Building:GetHoldingModel() then
+        return false, "Couldn't drop the currently held item."
+    end
+
     local GetModelAtCrosshair = self.Game.Building.GetModelAtCrosshair
 
     self.Game.Building.GetModelAtCrosshair = function()
@@ -34,17 +44,21 @@ function Manager:Pickup(Object)
     return unpack(Response)
 end
 
-function Manager:Notify(Text)
+function GameInterface:Drop()
+    return self.Game.Drop()
+end
+
+function GameInterface:Notify(Text)
     return self.Game.Communication:CreateScreenMessage(Text)
 end
 
-function Manager:Cleanup()
+function GameInterface:Cleanup()
     for Index, Revert in self.Revert do
         Revert()
     end
 end
 
-function Manager:Initialize()
+function GameInterface:Initialize()
     if not filtergc then
         return false, "An environment function is required for this operation: filtergc."
     end
@@ -117,7 +131,7 @@ function Manager:Initialize()
     return true
 end
 
-local X = Manager.new()
+local X = GameInterface.new()
 
 X:Initialize()
 X.Permissions.Drop = false
